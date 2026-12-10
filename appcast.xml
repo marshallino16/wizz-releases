@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>Wizz</title>
+    <link>https://github.com/marshallino16/wizz-releases</link>
+    <description>Mises à jour de Wizz</description>
+    <language>fr</language>
+    <item>
+      <title>Wizz 0.2.0 (2)</title>
+      <pubDate>Thu, 10 Dec 2026 14:48:24 GMT</pubDate>
+      <sparkle:version>2</sparkle:version>
+      <sparkle:shortVersionString>0.2.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Nouveautés</h3>
+<ul>
+<li><b>Wizz custom</b> : éclairs, confettis, cœurs, chats laser, ou ta propre image collée 4 fois sur l'écran de ton ami</li>
+<li><b>Thèmes</b> : Papier, Rétro 2000 et Glossy 2005</li>
+<li><b>Réglages</b> dans un panneau à part</li>
+<li><b>Mises à jour automatiques</b> : Wizz te proposera les prochaines versions tout seul</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/marshallino16/wizz-releases/releases/download/v0.2.0-2/Wizz-0.2.0-2.dmg" type="application/octet-stream" sparkle:edSignature="nfV+njzUq7P1DeOFZw2k+VU6HQDu8SyHgHuq4EnjayLDkLvgKaoWEQPlUm7LXD4gdc9OPG7quGvWoZUSmweLDQ==" length="3574153"/>
+    </item>
+  </channel>
+</rss>
