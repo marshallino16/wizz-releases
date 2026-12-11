@@ -6,6 +6,22 @@
     <description>Mises à jour de Wizz</description>
     <language>fr</language>
     <item>
+      <title>Wizz 0.2.2 (4)</title>
+      <pubDate>Fri, 11 Dec 2026 09:07:04 GMT</pubDate>
+      <sparkle:version>4</sparkle:version>
+      <sparkle:shortVersionString>0.2.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Nouveau thème MSN</h3>
+<ul>
+<li>Le thème « MSN » remplace « Rétro 2000 » et « Glossy 2005 » : bandeau wizz Messenger, avatar encadré, liste de contacts avec bonshommes verts, boutons façon Vista.</li>
+<li>Ton statut se change directement dans l'en-tête : « En ligne » ou « Occupé » (wizz en pause).</li>
+<li>Le wizz reçu s'annonce avec une popup qui monte en bas à droite de l'écran, comme à l'époque.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/marshallino16/wizz-releases/releases/download/v0.2.2-4/Wizz-0.2.2-4.dmg" type="application/octet-stream" sparkle:edSignature="OOJU9Bh1Ix1bfFInLrHW9lwDyOxOMMRcprJTt3/rnF740NDvZ84GE64GjBW2oERAiL+mK+vDEKko9inA9EdhBw==" length="3585348"/>
+    </item>
+    <item>
       <title>Wizz 0.2.1 (3)</title>
       <pubDate>Thu, 10 Dec 2026 15:04:15 GMT</pubDate>
       <sparkle:version>3</sparkle:version>
