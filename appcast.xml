@@ -6,6 +6,20 @@
     <description>Mises à jour de Wizz</description>
     <language>fr</language>
     <item>
+      <title>Wizz 0.2.4 (6)</title>
+      <pubDate>Fri, 11 Dec 2026 13:16:28 GMT</pubDate>
+      <sparkle:version>6</sparkle:version>
+      <sparkle:shortVersionString>0.2.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Correction</h3>
+<ul>
+<li>Le glisser-déposer d'image marche enfin : glisse une image ou un GIF sur l'icône Wizz de la barre de menus, un petit panneau s'ouvre avec tes amis, lâche l'image sur l'un d'eux et le wizz part.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/marshallino16/wizz-releases/releases/download/v0.2.4-6/Wizz-0.2.4-6.dmg" type="application/octet-stream" sparkle:edSignature="VMvUiiew04P8Kxzvl72mB9Ej/Pve3eh6UIcsNDuI4k9TV8iOZZg19HoOzE7DtBacyuJ57lUEtDizxtBAYeWfCg==" length="3687988"/>
+    </item>
+    <item>
       <title>Wizz 0.2.3 (5)</title>
       <pubDate>Fri, 11 Dec 2026 09:34:00 GMT</pubDate>
       <sparkle:version>5</sparkle:version>
