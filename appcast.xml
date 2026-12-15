@@ -6,6 +6,21 @@
     <description>Mises à jour de Wizz</description>
     <language>fr</language>
     <item>
+      <title>Wizz 0.2.5 (7)</title>
+      <pubDate>Tue, 15 Dec 2026 17:26:29 GMT</pubDate>
+      <sparkle:version>7</sparkle:version>
+      <sparkle:shortVersionString>0.2.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Nouveautés</h3>
+<ul>
+<li>Ton statut « Occupé » est maintenant visible par tes amis : ils voient « (Occupé) » et un bonhomme rouge, et ne peuvent pas te wizzer.</li>
+<li>Quand ton Mac est verrouillé, tu passes automatiquement « Occupé » : aucun wizz, ni son, ni secousse. Tu retrouves ton statut au déverrouillage.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/marshallino16/wizz-releases/releases/download/v0.2.5-7/Wizz-0.2.5-7.dmg" type="application/octet-stream" sparkle:edSignature="TcM/enncCNz5zQfRV28xuHRm0P/Msc0W5MoY7pH0h21xyYXjFa63nTQxh3OoHUU0WlJkeEpdto33K9RiGw0lAw==" length="3718631"/>
+    </item>
+    <item>
       <title>Wizz 0.2.4 (6)</title>
       <pubDate>Fri, 11 Dec 2026 13:16:28 GMT</pubDate>
       <sparkle:version>6</sparkle:version>
