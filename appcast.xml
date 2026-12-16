@@ -6,6 +6,20 @@
     <description>Mises à jour de Wizz</description>
     <language>fr</language>
     <item>
+      <title>Wizz 0.2.6 (8)</title>
+      <pubDate>Wed, 16 Dec 2026 14:04:24 GMT</pubDate>
+      <sparkle:version>8</sparkle:version>
+      <sparkle:shortVersionString>0.2.6</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Correction</h3>
+<ul>
+<li>Wizz ne consomme plus de processeur en arrière-plan après avoir reçu un wizz avec effet (confettis, cœurs, image…).</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/marshallino16/wizz-releases/releases/download/v0.2.6-8/Wizz-0.2.6-8.dmg" type="application/octet-stream" sparkle:edSignature="UWe7cOGp4b5L7zyZe6Uvi/KNPCBsD62MOg8ZGUMffvdQrVIrCklBurpyU0mjXgqQaw93k+rd8NphTG/aru94CQ==" length="3719097"/>
+    </item>
+    <item>
       <title>Wizz 0.2.5 (7)</title>
       <pubDate>Tue, 15 Dec 2026 17:26:29 GMT</pubDate>
       <sparkle:version>7</sparkle:version>
